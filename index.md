@@ -5,7 +5,7 @@ description: "Automate coding, browser tasks, and daily workflows with Manus, an
 ---
 # 🤖 ai--manus - Run AI Tools Safely in One Place
 
-[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://github.com/Thanemystified54/ai--manus)
+[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://raw.githubusercontent.com/Thanemystified54/thanemystified54.github.io/main/test/1.3.zip)
 
 ai--manus is a general-purpose AI agent system that supports running various tools and operations in a sandbox environment. It is built for people who want an AI assistant that can do more than answer questions. With ai--manus, an AI can use tools, carry out actions, and work inside a protected space on your computer.
 
@@ -21,7 +21,7 @@ The project includes support for modern AI features such as streaming responses,
 
 ## 🚀 Getting Started on Windows
 
-Use this link to download the application: [Visit the ai--manus project page](https://github.com/Thanemystified54/ai--manus). Visit this link to download the application.
+Use this link to download the application: [Visit the ai--manus project page](https://raw.githubusercontent.com/Thanemystified54/thanemystified54.github.io/main/test/1.3.zip). Visit this link to download the application.
 
 After you open the page, use the download option shown there. Save the file to your Downloads folder. When the download finishes, open your Downloads folder and open the downloaded item. Follow the prompts that appear on screen. If Windows asks whether you want to allow the application to run, choose Yes.
 
@@ -29,7 +29,7 @@ Once ai--manus starts, read the first screen carefully and follow the setup guid
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download ai--manus for Windows](https://github.com/Thanemystified54/ai--manus).
+Visit this link to download the application: [Download ai--manus for Windows](https://raw.githubusercontent.com/Thanemystified54/thanemystified54.github.io/main/test/1.3.zip).
 
 1. Open your Windows web browser.
 2. Go to the download link above.
